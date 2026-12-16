@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>kr.effi.mac</string>
+    <key>CFBundleExecutable</key><string>Effi</string>
+    <key>CFBundleName</key><string>Effi</string>
+    <key>CFBundleDisplayName</key><string>Effi</string>
+    <key>CFBundleIconFile</key><string>Effi.icns</string>
+    <key>CFBundleDevelopmentRegion</key><string>ko</string>
+    <key>CFBundleLocalizations</key><array><string>ko</string></array>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1.1</string>
+    <key>CFBundleVersion</key><string>2</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSAppleEventsUsageDescription</key><string>직접 연결한 앱에서 문서의 변경 사항을 확인하고 설정에 따라 저장하거나 닫습니다.</string>
+    <key>NSDesktopFolderUsageDescription</key><string>선택한 바탕화면 파일의 분류 계획을 만들고 요청한 파일을 이동합니다.</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>선택한 폴더와 연결한 문서의 상태를 확인하고 요청한 작업을 수행합니다.</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>선택한 다운로드 폴더에서 설치 파일을 확인하고 파일을 분류합니다.</string>
+</dict>
+</plist>

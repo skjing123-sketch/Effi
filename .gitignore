@@ -1,0 +1,22 @@
+.build/
+.swiftpm/
+.DS_Store
+*.xcuserstate
+dist/
+DerivedData/
+xcuserdata/
+*.xcresult/
+*.dSYM/
+*.app/
+*.zip
+
+# Private validation notes and local build configuration
+/Validation/
+.env
+.env.*
+*.log
+*.p12
+*.mobileprovision
+*.provisionprofile
+*.key
+*.pem
